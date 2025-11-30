@@ -1,0 +1,18 @@
+# Step-by-step commands to upload to GitHub
+
+# 1. Initialize Git repository
+git init
+
+# 2. Add all files to staging
+git add .
+
+# 3. Create first commit
+git commit -m "Initial commit: Flutter Firebase Course App"
+
+# 4. Add your GitHub repository as remote
+# Replace YOUR_USERNAME with your actual GitHub username
+git remote add origin https://github.com/YOUR_USERNAME/student-course-app.git
+
+# 5. Push to GitHub
+git branch -M main
+git push -u origin main

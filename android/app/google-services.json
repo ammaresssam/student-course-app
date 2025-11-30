@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "934077680146",
+    "project_id": "school-app-68f6c",
+    "storage_bucket": "school-app-68f6c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:934077680146:android:f842a8e8771d7c8b5ee6cb",
+        "android_client_info": {
+          "package_name": "com.example.student_course_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCeVJoQuAgaa7oWEIUJMF3VNW-mY5a04vs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
